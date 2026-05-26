@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucky Draw </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <h1>Lucky Draw</h1>
+   <p>Enter your name and guess a number to see if you win!</p>
+
+   <input type="text" id="name" placeholder="Enter your name" required>
+   <p id="msg-name"></p>
+
+   <input type="number" id="guess" placeholder="Guess a number between 1 and 10"  min="1" max="10" required>
+   <p id="msg-guess"></p>
+
+   <button onclick="checkForm()">Try My Luck !!!</button>
+   <p id="result"></p>
+   <p id="timer"></p>
+
+   <script src="lucky.js">
+    
+   </script>
+</body>
+</html>
